@@ -1,3 +1,4 @@
-LeetCode Stats
 
-"LeetCode Stats" (https://leetcard.jacoblin.cool/Maryam-Abed)
+## LeetCode Stats:
+
+![LeetCode](https://leetcard.jacoblin.cool/Maryam-Abed)
